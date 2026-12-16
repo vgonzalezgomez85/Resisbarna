@@ -488,3 +488,16 @@ body{margin:0; background:#07080c;}
   html{scroll-behavior:auto;}
   .rb *,.rb *::before,.rb *::after{transition:none !important; animation:none !important;}
 }
+
+/* ---------- carteles de temporada ---------- */
+.rb-posters{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+.rb-posters a{display:block; border-radius:14px; overflow:hidden; background:var(--panel); border:1px solid var(--line);
+  border-top:3px solid var(--c); transition:.15s; text-decoration:none; color:var(--txt);}
+.rb-posters a:hover{transform:translateY(-4px); border-color:var(--c);}
+.rb-posters img{display:block; width:100%; height:auto; aspect-ratio:1132/1600; object-fit:cover;}
+.rb-posters span{display:block; padding:10px 14px; font-weight:700; font-size:14px; letter-spacing:.04em; text-transform:uppercase;}
+@media(max-width:820px){
+  .rb-posters{grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:72%; overflow-x:auto;
+    scroll-snap-type:x mandatory; padding-bottom:8px; -webkit-overflow-scrolling:touch;}
+  .rb-posters a{scroll-snap-align:start;}
+}
