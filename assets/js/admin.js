@@ -2,10 +2,13 @@
   var OWNER = 'vgonzalezgomez85';
   var REPO = 'Resisbarna';
   var BRANCH = 'main';
-  var DATA_PATH = 'assets/data/temporada-2026.json';
-  var PDF_DIR = 'assets/pdfs/2026';
-  var CLASIF_DIR = 'assets/pdfs/clasificaciones-2026';
-  var RESULT_DIR = 'resultados/2026';
+  // Temporada que edita el panel. Al cambiar de año basta con tocar esta línea
+  // (y crear assets/data/temporada-AAAA.json).
+  var YEAR = 2027;
+  var DATA_PATH = 'assets/data/temporada-' + YEAR + '.json';
+  var PDF_DIR = 'assets/pdfs/' + YEAR;
+  var CLASIF_DIR = 'assets/pdfs/clasificaciones-' + YEAR;
+  var RESULT_DIR = 'resultados/' + YEAR;
   var CAMPEONATOS = ['GT', 'Grupo C', 'Le Mans Series'];
   var DOC_TYPES = ['Resultado carrera', 'Verificaciones', 'Resumen verificaciones', 'Mangas'];
   // El resultado de carrera puede ser el export HTML de PitWall o un PDF
@@ -83,7 +86,7 @@
 
   function saveData(message){
     var content = utf8ToB64(serializeData());
-    var body = { message: message || 'Actualiza datos de temporada 2026', content: content, branch: BRANCH, sha: state.sha };
+    var body = { message: message || 'Actualiza datos de temporada ' + YEAR, content: content, branch: BRANCH, sha: state.sha };
     return api('contents/' + DATA_PATH, { method: 'PUT', body: JSON.stringify(body) }).then(function(res){
       if(!res.ok) return res.json().then(function(j){ throw new Error(j.message || 'Error al guardar'); });
       return res.json();
@@ -340,8 +343,8 @@
     var sede = slugWords(race.sede);
     if(target.indexOf('doc:') === 0){
       var docName = target.slice(4);
-      if(isHtml(file)) return RESULT_DIR + '/' + CAMP_SLUG[race.campeonato] + '-' + sede.join('-').toLowerCase() + '-2026.html';
-      return PDF_DIR + '/' + DOC_PREFIX[docName] + '_' + sede.join('_').toUpperCase() + '_' + CAMP_CODE[race.campeonato] + '_2026.pdf';
+      if(isHtml(file)) return RESULT_DIR + '/' + CAMP_SLUG[race.campeonato] + '-' + sede.join('-').toLowerCase() + '-' + YEAR + '.html';
+      return PDF_DIR + '/' + DOC_PREFIX[docName] + '_' + sede.join('_').toUpperCase() + '_' + CAMP_CODE[race.campeonato] + '_' + YEAR + '.pdf';
     }
     var cl = state.data.clasificaciones.find(function(c){ return 'clasif:' + c._id === target; });
     return (cl && cl.pdf && sinVersion(cl.pdf)) || (CLASIF_DIR + '/' + sanitizeFilename(file.name));
@@ -566,7 +569,7 @@
   // ---------- guardar cambios (sede/fecha/altas/bajas) ----------
   saveBtn.addEventListener('click', function(){
     setStatus('Guardando…', '');
-    saveData('Edita datos de temporada 2026 desde el panel').then(function(){
+    saveData('Edita datos de temporada ' + YEAR + ' desde el panel').then(function(){
       setStatus('Guardado ✓ — la web se actualizará en 1-2 minutos', 'ok');
     }).catch(function(err){
       setStatus('Error: ' + err.message, 'err');
