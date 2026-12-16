@@ -115,7 +115,7 @@ function buildPage(){
 
   const footer = `
   <footer>
-    <div>${esc(m.marca)} ${esc(m.modelo)} · Temporada 2026 · <b>${esc(m.datos[0]?m.datos[0].valor:'')}</b> · <b>resisbarna.es</b></div>
+    <div>${esc(m.marca)} ${esc(m.modelo)} · Temporada ${esc(m.temporada || 2026)} · <b>${esc(m.datos[0]?m.datos[0].valor:'')}</b> · <b>resisbarna.es</b></div>
     <div class="footer-spons">
       <img src="${LOGO_SLOT}" alt="Slot.it">
       <img src="${LOGO_POLI}" alt="Policar">

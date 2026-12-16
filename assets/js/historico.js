@@ -3,12 +3,12 @@
   var contentEl = document.getElementById('content');
 
   var YEARS = [];
-  for (var y = 2025; y >= 2003; y--) YEARS.push(y);
+  for (var y = 2026; y >= 2003; y--) YEARS.push(y);
   select.innerHTML = YEARS.map(function(y){ return '<option value="' + y + '">' + y + '</option>'; }).join('');
 
   var params = new URLSearchParams(location.search);
   var year = params.get('year');
-  if (!year || YEARS.indexOf(parseInt(year, 10)) === -1) year = '2025';
+  if (!year || YEARS.indexOf(parseInt(year, 10)) === -1) year = '2026';
 
   function colorFor(camp){
     var c = (camp||'').toLowerCase();
