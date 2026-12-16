@@ -153,7 +153,7 @@
     var sel = race.seleccion;
     var seleccionSelect = sel && sel.opciones && sel.opciones.length
       ? '<select name="seleccion" required>' +
-          '<option value="" disabled selected>¿En qué ' + esc(sel.campo.toLowerCase()) + ' corres?</option>' +
+          '<option value="" disabled selected>' + esc(sel.campo) + '</option>' +
           sel.opciones.map(function(o){ return '<option value="' + esc(o) + '">' + esc(o) + '</option>'; }).join('') +
         '</select>'
       : '';
