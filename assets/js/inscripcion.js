@@ -3,10 +3,17 @@
   // Apps Script publicado como Web App (termina en /exec). Instrucciones:
   // ver docs/apps-script-inscripciones.gs — ese mismo archivo se instala
   // una vez por cada Sheet.
+  // Temporada 2027: un Google Sheet NUEVO por campeonato (no reutilizar los
+  // de 2026, que crean una pestaña por sede y mezclarían las inscripciones).
+  // Mientras una URL esté vacía, esa prueba muestra "en configuración".
+  // URLs de 2026, por si hiciera falta consultarlas:
+  //   GT:             https://script.google.com/macros/s/AKfycbzfgNbWfsk28jsgd5jKWMsHN3q-ic_Z-NpefZR2NALzVE31AMsxpK3qV3Yl7ZS0WK29tQ/exec
+  //   Grupo C:        https://script.google.com/macros/s/AKfycbzs9uXKtSgCqTivj7VXSDVFNKHWLAu9XSX9DSQ-rfwLK99Kz_9egvXW9gTgGLuc39ONHw/exec
+  //   Le Mans Series: https://script.google.com/macros/s/AKfycbwoFkMfhirKNj2cb1OIeOI_B4MQpe7igAyy1UavooyANJGpTGIbB5y1kSTcdwKambLoZQ/exec
   var SCRIPT_URLS = {
-    'GT': 'https://script.google.com/macros/s/AKfycbzfgNbWfsk28jsgd5jKWMsHN3q-ic_Z-NpefZR2NALzVE31AMsxpK3qV3Yl7ZS0WK29tQ/exec',
-    'Grupo C': 'https://script.google.com/macros/s/AKfycbzs9uXKtSgCqTivj7VXSDVFNKHWLAu9XSX9DSQ-rfwLK99Kz_9egvXW9gTgGLuc39ONHw/exec',
-    'Le Mans Series': 'https://script.google.com/macros/s/AKfycbwoFkMfhirKNj2cb1OIeOI_B4MQpe7igAyy1UavooyANJGpTGIbB5y1kSTcdwKambLoZQ/exec'
+    'GT': '',
+    'Grupo C': '',
+    'Le Mans Series': ''
   };
   function scriptUrlFor(campeonato){ return SCRIPT_URLS[campeonato] || ''; }
   function isConfigured(campeonato){ return scriptUrlFor(campeonato).indexOf('http') === 0; }
@@ -61,6 +68,9 @@
   // Contador + lista de apuntados de una prueba (se puede repintar solo
   // esto, sin tocar el formulario, cuando llegan los datos de la hoja).
   function statusParts(race){
+    if(!isConfigured(race.campeonato)){
+      return { badge: '<span class="rb-insc-count zero">Inscripción online próximamente</span>', list: '' };
+    }
     if(!inscripcionesLoaded){
       return { badge: '<span class="rb-insc-count loading">Cargando apuntados…</span>', list: '' };
     }
@@ -139,7 +149,7 @@
         '<input type="text" name="piloto2" placeholder="Piloto 2 (opcional)">';
     // Cada campeonato puede tener su propio desplegable de selección
     // (p.ej. "Copa" en GT con GT/GT2/SLOT.IT, o "Categoría" en Grupo C
-    // con C1/C2), definido en temporada-2026.json por prueba.
+    // con C1/C2), definido en el temporada-AAAA.json por prueba.
     var sel = race.seleccion;
     var seleccionSelect = sel && sel.opciones && sel.opciones.length
       ? '<select name="seleccion" required>' +
@@ -207,7 +217,7 @@
       fecha: race.fecha,
       dia: dia,
       // El nombre de columna (Copa, Categoría…) lo decide la prueba en
-      // temporada-2026.json; el Apps Script guarda por nombre de campo.
+      // temporada-AAAA.json; el Apps Script guarda por nombre de campo.
       campoSeleccion: race.seleccion ? race.seleccion.campo : '',
       seleccion: seleccionValor,
       equipo: equipo,
@@ -287,7 +297,7 @@
   }
 
   syncFilterButtons();
-  fetch('assets/data/temporada-2026.json').then(function(r){ return r.json(); }).then(function(data){
+  fetch(racesEl.dataset.temporada || 'assets/data/temporada-2026.json').then(function(r){ return r.json(); }).then(function(data){
     temporada = data;
 
     if(detailMode){

@@ -1,0 +1,228 @@
+{
+  "year": 2027,
+  "races": [
+    {
+      "campeonato": "GT",
+      "sede": "El Sot",
+      "fecha": "2027-01-22",
+      "seleccion": {
+        "campo": "Copa",
+        "opciones": [
+          "GT",
+          "GT2",
+          "SLOT.IT"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "GT",
+      "sede": "Slot for You",
+      "fecha": "2027-02-19",
+      "seleccion": {
+        "campo": "Copa",
+        "opciones": [
+          "GT",
+          "GT2",
+          "SLOT.IT"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "GT",
+      "sede": "Slotmania",
+      "fecha": "2027-03-12",
+      "seleccion": {
+        "campo": "Copa",
+        "opciones": [
+          "GT",
+          "GT2",
+          "SLOT.IT"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "GT",
+      "sede": "GASS",
+      "fecha": "2027-04-16",
+      "seleccion": {
+        "campo": "Copa",
+        "opciones": [
+          "GT",
+          "GT2",
+          "SLOT.IT"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "GT",
+      "sede": "GASS BIS",
+      "fecha": "2027-05-28",
+      "seleccion": {
+        "campo": "Copa",
+        "opciones": [
+          "GT",
+          "GT2",
+          "SLOT.IT"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "GT",
+      "sede": "Crono",
+      "fecha": "2027-09-17",
+      "seleccion": {
+        "campo": "Copa",
+        "opciones": [
+          "GT",
+          "GT2",
+          "SLOT.IT"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "GT",
+      "sede": "Slot Car",
+      "fecha": "2027-10-08",
+      "seleccion": {
+        "campo": "Copa",
+        "opciones": [
+          "GT",
+          "GT2",
+          "SLOT.IT"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "GT",
+      "sede": "SCM",
+      "fecha": "2027-10-29",
+      "seleccion": {
+        "campo": "Copa",
+        "opciones": [
+          "GT",
+          "GT2",
+          "SLOT.IT"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "Grupo C",
+      "sede": "El Sot",
+      "fecha": "2027-01-15",
+      "seleccion": {
+        "campo": "Categoría",
+        "opciones": [
+          "C1",
+          "C2"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "Grupo C",
+      "sede": "Slot for You",
+      "fecha": "2027-02-05",
+      "seleccion": {
+        "campo": "Categoría",
+        "opciones": [
+          "C1",
+          "C2"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "Grupo C",
+      "sede": "Slotmania",
+      "fecha": "2027-03-05",
+      "seleccion": {
+        "campo": "Categoría",
+        "opciones": [
+          "C1",
+          "C2"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "Le Mans Series",
+      "sede": "Gasclavat",
+      "fecha": "2027-04-09",
+      "seleccion": {
+        "campo": "Categoría",
+        "opciones": [
+          "Hypercar / LMDH",
+          "LMP2",
+          "GT3"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "Le Mans Series",
+      "sede": "Slot Car",
+      "fecha": "2027-05-14",
+      "seleccion": {
+        "campo": "Categoría",
+        "opciones": [
+          "Hypercar / LMDH",
+          "LMP2",
+          "GT3"
+        ]
+      },
+      "documentos": []
+    },
+    {
+      "campeonato": "Le Mans Series",
+      "sede": "Crono",
+      "fecha": "2027-06-11",
+      "seleccion": {
+        "campo": "Categoría",
+        "opciones": [
+          "Hypercar / LMDH",
+          "LMP2",
+          "GT3"
+        ]
+      },
+      "documentos": []
+    }
+  ],
+  "clasificaciones": [
+    {
+      "nombre": "Clasificación general",
+      "pdf": null
+    },
+    {
+      "nombre": "Clasificación GT2",
+      "pdf": null
+    },
+    {
+      "nombre": "Clasificación Copa Slot.it",
+      "pdf": null
+    },
+    {
+      "nombre": "Clasificación Grupo C",
+      "pdf": null
+    },
+    {
+      "nombre": "Clasificación Le Mans Series",
+      "pdf": null
+    },
+    {
+      "nombre": "Clasificación Le Mans Series GT3",
+      "pdf": null
+    },
+    {
+      "nombre": "Clasificación Le Mans Series LMP2",
+      "pdf": null
+    }
+  ]
+}

@@ -2,6 +2,9 @@
   var contentEl = document.getElementById('content');
   var filtro = contentEl.dataset.campeonato || null; // null = todas (clasificaciones)
   var modo = contentEl.dataset.modo || 'resultados'; // 'resultados' | 'clasificaciones'
+  // Cada página dice qué temporada muestra (data-year). Las páginas de 2026
+  // no lo llevan y siguen cargando 2026.
+  var year = contentEl.dataset.year || '2026';
 
   var COLORS = { 'GT': 'var(--gt)', 'Grupo C': 'var(--gc)', 'Le Mans Series': 'var(--lms)' };
   function colorFor(camp){ return COLORS[camp] || 'var(--red)'; }
@@ -46,7 +49,7 @@
     contentEl.innerHTML = html;
   }
 
-  fetch('../assets/data/temporada-2026.json').then(function(res){ return res.json(); }).then(function(data){
+  fetch('../assets/data/temporada-' + year + '.json').then(function(res){ return res.json(); }).then(function(data){
     if(modo === 'clasificaciones') renderClasificaciones(data);
     else renderResultados(data);
   }).catch(function(){

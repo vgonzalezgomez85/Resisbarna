@@ -4,3 +4,6 @@
 
 # Basura de macOS
 .DS_Store
+
+# Archivos temporales de Office (Excel/Word abiertos)
+~$*
