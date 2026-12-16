@@ -5,15 +5,15 @@
   // una vez por cada Sheet.
   // Temporada 2027: un Google Sheet NUEVO por campeonato (no reutilizar los
   // de 2026, que crean una pestaña por sede y mezclarían las inscripciones).
-  // Mientras una URL esté vacía, esa prueba muestra "en configuración".
+  // Si una URL se deja vacía, esa prueba muestra "en configuración".
   // URLs de 2026, por si hiciera falta consultarlas:
   //   GT:             https://script.google.com/macros/s/AKfycbzfgNbWfsk28jsgd5jKWMsHN3q-ic_Z-NpefZR2NALzVE31AMsxpK3qV3Yl7ZS0WK29tQ/exec
   //   Grupo C:        https://script.google.com/macros/s/AKfycbzs9uXKtSgCqTivj7VXSDVFNKHWLAu9XSX9DSQ-rfwLK99Kz_9egvXW9gTgGLuc39ONHw/exec
   //   Le Mans Series: https://script.google.com/macros/s/AKfycbwoFkMfhirKNj2cb1OIeOI_B4MQpe7igAyy1UavooyANJGpTGIbB5y1kSTcdwKambLoZQ/exec
   var SCRIPT_URLS = {
-    'GT': '',
-    'Grupo C': '',
-    'Le Mans Series': ''
+    'GT': 'https://script.google.com/macros/s/AKfycbyOYb3UKAs0Zevv1nEswp8439XPyCS78nNw6W4zbiBoqh5ueT0_0fLYAu6astbphuk7/exec',
+    'Grupo C': 'https://script.google.com/macros/s/AKfycbwuUdypjZ90pDnbiwy25OkAWat6wfsMcyo_WGncFhD326ZxpsxOufTxcnMOCimRyvPy/exec',
+    'Le Mans Series': 'https://script.google.com/macros/s/AKfycbwLEUJ002d4T664ozr9Qm3rNsqHAmEN6WiEQDAjLCWfnrRQPlcHto3tpF1qKBBu565s/exec'
   };
   function scriptUrlFor(campeonato){ return SCRIPT_URLS[campeonato] || ''; }
   function isConfigured(campeonato){ return scriptUrlFor(campeonato).indexOf('http') === 0; }
