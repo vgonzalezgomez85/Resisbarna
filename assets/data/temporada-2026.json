@@ -329,15 +329,15 @@
   "clasificaciones": [
     {
       "nombre": "Clasificación general",
-      "pdf": "assets/pdfs/clasificaciones-2026/CLASIFICACION_GENERAL_RESISBARNA2026.pdf"
+      "pdf": "assets/pdfs/clasificaciones-2026/clasificacion-RESISBARNA_2026-general.pdf?v=final2026"
     },
     {
       "nombre": "Clasificación GT2",
-      "pdf": "assets/pdfs/clasificaciones-2026/CLASIFICACION_GT2_RESISBARNA2026.pdf"
+      "pdf": "assets/pdfs/clasificaciones-2026/clasificacion-RESISBARNA_2026-gt2.pdf?v=final2026"
     },
     {
       "nombre": "Clasificación Copa Slot.it",
-      "pdf": "assets/pdfs/clasificaciones-2026/CLASIFICACION_COPA_RESISBARNA2026.pdf"
+      "pdf": "assets/pdfs/clasificaciones-2026/clasificacion-RESISBARNA_2026-copa_slotit.pdf?v=final2026"
     },
     {
       "nombre": "Clasificación Grupo C",
@@ -345,15 +345,15 @@
     },
     {
       "nombre": "Clasificación Le Mans Series",
-      "pdf": "assets/pdfs/clasificaciones-2026/clasificacion-RESISLEMANS_2026-general.pdf?v=mvo6qlb2"
+      "pdf": "assets/pdfs/clasificaciones-2026/clasificacion-RESISLEMANS_2026-general.pdf?v=final2026"
     },
     {
       "nombre": "Clasificación Le Mans Series GT3",
-      "pdf": "assets/pdfs/clasificaciones-2026/clasificacion-RESISLEMANS_2026-gt3_resisbarna.pdf?v=mvp3dhtt"
+      "pdf": "assets/pdfs/clasificaciones-2026/clasificacion-RESISLEMANS_2026-gt3_resisbarna.pdf?v=final2026"
     },
     {
       "nombre": "Clasificación Le Mans Series LMP2",
-      "pdf": "assets/pdfs/clasificaciones-2026/clasificacion-RESISLEMANS_2026-lmp-2.pdf?v=mvo6qwx7"
+      "pdf": "assets/pdfs/clasificaciones-2026/clasificacion-RESISLEMANS_2026-lmp-2.pdf?v=final2026"
     }
   ]
 }
