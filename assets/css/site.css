@@ -14,7 +14,10 @@ body{margin:0; background:#07080c;}
   --ink:#0c0d10; --panel:#15171d; --panel2:#1b1e26; --line:#2a2e39;
   --txt:#eef0f4; --muted:#9aa1ad;
   --red:#ed1b2f; --red-d:#c4121f; --amber:#ffc400; --cyan:#27c2d6;
-  --gt:var(--red); --gc:var(--amber); --lms:var(--cyan);
+  --orange:#f7931e; --blue:#3d7bff;
+  /* Colores de campeonato, alineados con los carteles 2027: GT amarillo,
+     Grupo C naranja Gulf, Le Mans azul. El rojo queda para marca y botones. */
+  --gt:var(--amber); --gc:var(--orange); --lms:var(--blue);
   font-family:'Barlow',system-ui,sans-serif; color:var(--txt);
   background:var(--ink); line-height:1.55; -webkit-font-smoothing:antialiased;
   position:relative; overflow:hidden;
@@ -120,7 +123,7 @@ body{margin:0; background:#07080c;}
   color:var(--muted); background:var(--panel); border:1px solid var(--line); padding:9px 16px; border-radius:30px; cursor:pointer; transition:.15s;}
 .rb-filters button:hover{color:#fff;}
 .rb-filters button.on{color:#0c0d10; background:#fff; border-color:#fff;}
-.rb-filters button[data-f="gt"].on{background:var(--gt); border-color:var(--gt); color:#fff;}
+.rb-filters button[data-f="gt"].on{background:var(--gt); border-color:var(--gt); color:#0c0d10;}
 .rb-filters button[data-f="gc"].on{background:var(--gc); border-color:var(--gc); color:#0c0d10;}
 .rb-filters button[data-f="lms"].on{background:var(--lms); border-color:var(--lms); color:#0c0d10;}
 
@@ -134,7 +137,6 @@ body{margin:0; background:#07080c;}
 .rb-meta .venue{font-family:'Saira Condensed',sans-serif; text-transform:uppercase; font-weight:700; font-size:21px;}
 .rb-meta .chip{display:inline-block; margin-top:4px; font-family:'Saira',sans-serif; text-transform:uppercase; letter-spacing:.1em;
   font-size:10.5px; font-weight:700; padding:3px 9px; border-radius:20px; color:#0c0d10; background:var(--c);}
-.rb-race[data-champ="gt"] .chip{color:#fff;}
 .rb-cta{font-family:'Saira',sans-serif; text-transform:uppercase; letter-spacing:.06em; font-weight:700; font-size:13px;
   padding:11px 18px; border-radius:9px; white-space:nowrap; transition:.15s;}
 .rb-cta.go{background:var(--red); color:#fff;}
