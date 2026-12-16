@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <!-- Logo PROVISIONAL de la sede SCM: sustituir cuando llegue el oficial -->
+  <rect width="300" height="300" fill="#fff"/>
+  <g transform="translate(45 45) scale(0.7)">
+  <g fill="none" stroke-linecap="round">
+    <path d="M40 200 C 90 200, 110 120, 150 120 S 210 200, 260 200" stroke="#000" stroke-width="22"/>
+    <path d="M40 200 C 90 200, 110 120, 150 120 S 210 200, 260 200" stroke="#ffc400" stroke-width="2" stroke-dasharray="10 8"/>
+  </g>
+  <text x="150" y="105" text-anchor="middle" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-style="italic" font-size="84" fill="#ffc400" stroke="#000" stroke-width="5" stroke-linejoin="round" paint-order="stroke" letter-spacing="2">SCM</text>
+  <text x="150" y="250" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="20" fill="#000" letter-spacing="6">SLOT CLUB</text>
+  </g>
+</svg>
