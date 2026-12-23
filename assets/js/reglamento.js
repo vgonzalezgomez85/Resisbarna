@@ -90,7 +90,7 @@ function buildPage(){
       </div>
       <div class="searchbar">
         <span class="ico">⌕</span>
-        <input type="text" id="search" placeholder="Buscar en el reglamento… (p.ej. «llantas», «piñón», «Mercedes», «+8»)" autocomplete="off">
+        <input type="text" id="search" placeholder="${esc(m.buscador || 'Buscar en el reglamento… (p.ej. «llantas», «piñón», «Mercedes», «+8»)')}" autocomplete="off">
         <button class="clr" id="clearSearch" aria-label="Limpiar">✕</button>
       </div>
       <div class="search-status" id="searchStatus"></div>
@@ -255,7 +255,8 @@ function init(){
 
   // lightbox (ampliar fotos)
   const lb=document.getElementById('lightbox'), lbImg=document.getElementById('lbImg'), lbCap=document.getElementById('lbCap');
-  document.getElementById('notesGrid').addEventListener('click',e=>{
+  const notesGrid=document.getElementById('notesGrid');
+  if(notesGrid) notesGrid.addEventListener('click',e=>{
     const img=e.target.closest('.note-imgs img'); if(!img) return;
     lbImg.src=img.src; lbCap.textContent=img.alt; lb.classList.add('show');
   });
