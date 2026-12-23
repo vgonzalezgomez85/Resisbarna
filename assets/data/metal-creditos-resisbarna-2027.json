@@ -1,0 +1,852 @@
+{
+  "campeonato": "RESISBARNA 2027",
+  "anio": 2027,
+  "generado": "2026-12-23",
+  "pilotos": [
+    {
+      "n": "Besay Porta",
+      "metal": "PLATINO",
+      "creditos": 30
+    },
+    {
+      "n": "Lucas Nevado",
+      "metal": "PLATINO",
+      "creditos": 19
+    },
+    {
+      "n": "Oscar Capel",
+      "metal": "PLATINO",
+      "creditos": 30
+    },
+    {
+      "n": "Xavi Cortada",
+      "metal": "PLATINO",
+      "creditos": 26
+    },
+    {
+      "n": "Albert Lombarte",
+      "metal": "ORO",
+      "creditos": 32
+    },
+    {
+      "n": "Albert Ranera",
+      "metal": "ORO",
+      "creditos": 8
+    },
+    {
+      "n": "Aleix Serra",
+      "metal": "ORO",
+      "creditos": 32
+    },
+    {
+      "n": "Alex Marin",
+      "metal": "ORO",
+      "creditos": 0
+    },
+    {
+      "n": "Alex Robles",
+      "metal": "ORO",
+      "creditos": 0
+    },
+    {
+      "n": "Carles Carreño",
+      "metal": "ORO",
+      "creditos": 28
+    },
+    {
+      "n": "Dani Gonzalez",
+      "metal": "ORO",
+      "creditos": 16
+    },
+    {
+      "n": "Edu Urrutia",
+      "metal": "ORO",
+      "creditos": 12
+    },
+    {
+      "n": "Eduard Cerda",
+      "metal": "ORO",
+      "creditos": 25
+    },
+    {
+      "n": "Gerard Malivern",
+      "metal": "ORO",
+      "creditos": 32
+    },
+    {
+      "n": "Germa Portet",
+      "metal": "ORO",
+      "creditos": 10
+    },
+    {
+      "n": "Guillem Romero",
+      "metal": "ORO",
+      "creditos": 8
+    },
+    {
+      "n": "Ignasi Baldominos",
+      "metal": "ORO",
+      "creditos": 14
+    },
+    {
+      "n": "Israel Nevado",
+      "metal": "ORO",
+      "creditos": 29
+    },
+    {
+      "n": "Ivan Sanchez",
+      "metal": "ORO",
+      "creditos": 20
+    },
+    {
+      "n": "Jm Molins",
+      "metal": "ORO",
+      "creditos": 14
+    },
+    {
+      "n": "Jm Sererols",
+      "metal": "ORO",
+      "creditos": 25
+    },
+    {
+      "n": "Joel Mendizabal",
+      "metal": "ORO",
+      "creditos": 31
+    },
+    {
+      "n": "Jordi Rierola",
+      "metal": "ORO",
+      "creditos": 2
+    },
+    {
+      "n": "Jordi Simo",
+      "metal": "ORO",
+      "creditos": 20
+    },
+    {
+      "n": "Jose Valero",
+      "metal": "ORO",
+      "creditos": 12
+    },
+    {
+      "n": "Julen Valbuena",
+      "metal": "ORO",
+      "creditos": 1
+    },
+    {
+      "n": "Marc Garcia",
+      "metal": "ORO",
+      "creditos": 6
+    },
+    {
+      "n": "Oriol Capdevila",
+      "metal": "ORO",
+      "creditos": 12
+    },
+    {
+      "n": "Pol Garcia",
+      "metal": "ORO",
+      "creditos": 0
+    },
+    {
+      "n": "Ruben Sanchez",
+      "metal": "ORO",
+      "creditos": 10
+    },
+    {
+      "n": "Sergi Martinez",
+      "metal": "ORO",
+      "creditos": 23
+    },
+    {
+      "n": "Valeri Jonama",
+      "metal": "ORO",
+      "creditos": 16
+    },
+    {
+      "n": "Victor Gonzalez",
+      "metal": "ORO",
+      "creditos": 29
+    },
+    {
+      "n": "Adam Parera",
+      "metal": "PLATA",
+      "creditos": 27
+    },
+    {
+      "n": "Albert Figuerola",
+      "metal": "PLATA",
+      "creditos": 6
+    },
+    {
+      "n": "Albert Trafach",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Alberto Bolsa",
+      "metal": "PLATA",
+      "creditos": 27
+    },
+    {
+      "n": "Alfons Barcelo",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Angel Navarro",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Bernat Vivas",
+      "metal": "PLATA",
+      "creditos": 28
+    },
+    {
+      "n": "David Izquierdo",
+      "metal": "PLATA",
+      "creditos": 22
+    },
+    {
+      "n": "David Mercader",
+      "metal": "PLATA",
+      "creditos": 28
+    },
+    {
+      "n": "Dino Ros",
+      "metal": "PLATA",
+      "creditos": 27
+    },
+    {
+      "n": "Eduard Gil",
+      "metal": "PLATA",
+      "creditos": 22
+    },
+    {
+      "n": "Enric Illa",
+      "metal": "PLATA",
+      "creditos": 28
+    },
+    {
+      "n": "Gabriel Rodriguez",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Joan Fontanals",
+      "metal": "PLATA",
+      "creditos": 22
+    },
+    {
+      "n": "Jordi Cantos",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Jordi Martin",
+      "metal": "PLATA",
+      "creditos": 21
+    },
+    {
+      "n": "Jordi Perez",
+      "metal": "PLATA",
+      "creditos": 28
+    },
+    {
+      "n": "Jordi Robles",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Juanra Mesas",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Lorenzo Rodriguez",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Manel Soriano",
+      "metal": "PLATA",
+      "creditos": 28
+    },
+    {
+      "n": "Marc Casanovas",
+      "metal": "PLATA",
+      "creditos": 0
+    },
+    {
+      "n": "Marc Lansac",
+      "metal": "PLATA",
+      "creditos": 11
+    },
+    {
+      "n": "Miquel Bonavida",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Oriol Serra",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Oscar Alarcon",
+      "metal": "PLATA",
+      "creditos": 6
+    },
+    {
+      "n": "Oscar Mauran",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Oscar Vila",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Pau Ponti",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Raul Ramirez",
+      "metal": "PLATA",
+      "creditos": 20
+    },
+    {
+      "n": "Richard Arredondo",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Robert Torres",
+      "metal": "PLATA",
+      "creditos": 28
+    },
+    {
+      "n": "Sergi Saladrigas",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Sergi Sola",
+      "metal": "PLATA",
+      "creditos": 28
+    },
+    {
+      "n": "Vicens Febrero",
+      "metal": "PLATA",
+      "creditos": 32
+    },
+    {
+      "n": "Victor Leon",
+      "metal": "PLATA",
+      "creditos": 22
+    },
+    {
+      "n": "Victor Querol",
+      "metal": "PLATA",
+      "creditos": 18
+    },
+    {
+      "n": "Abel Vizu",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Adolfo Chico",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Adrián Verde",
+      "metal": "BRONCE",
+      "creditos": 30
+    },
+    {
+      "n": "Albert Delgado",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Alexis Martinez",
+      "metal": "BRONCE",
+      "creditos": 26
+    },
+    {
+      "n": "Arnau Reguero",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Artur Valero",
+      "metal": "BRONCE",
+      "creditos": 27
+    },
+    {
+      "n": "Carles Cabeza",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Carles Galimany",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Carles Marti",
+      "metal": "BRONCE",
+      "creditos": 27
+    },
+    {
+      "n": "Carlos Fernandez",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Carlos Saura",
+      "metal": "BRONCE",
+      "creditos": 26
+    },
+    {
+      "n": "Cesc Figueras",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Cristian Acacio",
+      "metal": "BRONCE",
+      "creditos": 16
+    },
+    {
+      "n": "Cristian Acacio Jr",
+      "metal": "BRONCE",
+      "creditos": 8
+    },
+    {
+      "n": "Cristian Diaz",
+      "metal": "BRONCE",
+      "creditos": 30
+    },
+    {
+      "n": "Daniel Fernandez",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Dario Biondi",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "David Celaya",
+      "metal": "BRONCE",
+      "creditos": 22
+    },
+    {
+      "n": "David Olive",
+      "metal": "BRONCE",
+      "creditos": 31
+    },
+    {
+      "n": "David Vendrell",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Diego Rueda",
+      "metal": "BRONCE",
+      "creditos": 24
+    },
+    {
+      "n": "Enric Segura",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Eric Mareque",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Ernest Ribera",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Felix Feijo",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Ferran Buxeda",
+      "metal": "BRONCE",
+      "creditos": 8
+    },
+    {
+      "n": "Fidel Soler",
+      "metal": "BRONCE",
+      "creditos": 0
+    },
+    {
+      "n": "Fran Socuellamos",
+      "metal": "BRONCE",
+      "creditos": 31
+    },
+    {
+      "n": "Francesc Vivas",
+      "metal": "BRONCE",
+      "creditos": 20
+    },
+    {
+      "n": "Gabriel Bohigas",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "German Martin",
+      "metal": "BRONCE",
+      "creditos": 27
+    },
+    {
+      "n": "German Saez",
+      "metal": "BRONCE",
+      "creditos": 20
+    },
+    {
+      "n": "Guillem Martinez",
+      "metal": "BRONCE",
+      "creditos": 0
+    },
+    {
+      "n": "Guillermo Asins",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Javi Hijano",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Javi Muñoz",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Javi Romero",
+      "metal": "BRONCE",
+      "creditos": 26
+    },
+    {
+      "n": "Javier Montero",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Javier Romero",
+      "metal": "BRONCE",
+      "creditos": 23
+    },
+    {
+      "n": "Javier Texido",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Jj Gracia",
+      "metal": "BRONCE",
+      "creditos": 16
+    },
+    {
+      "n": "Joan Castro",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Joan Teixido",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Joaquim Godesart",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Joaquim Riera",
+      "metal": "BRONCE",
+      "creditos": 24
+    },
+    {
+      "n": "Jonatan Oliva",
+      "metal": "BRONCE",
+      "creditos": 22
+    },
+    {
+      "n": "Jordi Figueras",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Jordi Fortmatger",
+      "metal": "BRONCE",
+      "creditos": 8
+    },
+    {
+      "n": "Jordi Muñoz",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Jordi Rosello",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Jorge Valdivieso",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Jose Cajo",
+      "metal": "BRONCE",
+      "creditos": 23
+    },
+    {
+      "n": "Jose Carnero",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Jose Guaz",
+      "metal": "BRONCE",
+      "creditos": 24
+    },
+    {
+      "n": "Jose Marcos",
+      "metal": "BRONCE",
+      "creditos": 27
+    },
+    {
+      "n": "Jose Maria Martinez",
+      "metal": "BRONCE",
+      "creditos": 25
+    },
+    {
+      "n": "Josep Maria Carbonell",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Josep Nebot",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Josep Pinto",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Josepe Guaz",
+      "metal": "BRONCE",
+      "creditos": 24
+    },
+    {
+      "n": "Juan Carlos Bolsa",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Kim Riera",
+      "metal": "BRONCE",
+      "creditos": 29
+    },
+    {
+      "n": "Luis Delgado",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Lukas Nevado",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Manel Temprano",
+      "metal": "BRONCE",
+      "creditos": 8
+    },
+    {
+      "n": "Manuel Escudero",
+      "metal": "BRONCE",
+      "creditos": 24
+    },
+    {
+      "n": "Manuel Marquez",
+      "metal": "BRONCE",
+      "creditos": 22
+    },
+    {
+      "n": "Marc Climent",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Marc Doblas",
+      "metal": "BRONCE",
+      "creditos": 24
+    },
+    {
+      "n": "Marc Ferran",
+      "metal": "BRONCE",
+      "creditos": 16
+    },
+    {
+      "n": "Marc Nomen",
+      "metal": "BRONCE",
+      "creditos": 27
+    },
+    {
+      "n": "Marc Robles",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Marcos Rodriguez",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Marius Magro",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Miki Teres",
+      "metal": "BRONCE",
+      "creditos": 26
+    },
+    {
+      "n": "Moises Sierra",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Oriol Vidal",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Oscar Mesas",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Pau Doblas",
+      "metal": "BRONCE",
+      "creditos": 24
+    },
+    {
+      "n": "Pedro Navarro",
+      "metal": "BRONCE",
+      "creditos": 30
+    },
+    {
+      "n": "Pepe Araujo",
+      "metal": "BRONCE",
+      "creditos": 30
+    },
+    {
+      "n": "Pepe Mejias",
+      "metal": "BRONCE",
+      "creditos": 22
+    },
+    {
+      "n": "Pepito Guaz",
+      "metal": "BRONCE",
+      "creditos": 29
+    },
+    {
+      "n": "Pere Niño",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Quique Mareque",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Rafa Muñoz",
+      "metal": "BRONCE",
+      "creditos": 32
+    },
+    {
+      "n": "Raimon Rovellats",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Raul Egea",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Robert Gil",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Sergi Barjuan",
+      "metal": "BRONCE",
+      "creditos": 29
+    },
+    {
+      "n": "Toni Castañe",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Toni Roset",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Toni Santos",
+      "metal": "BRONCE",
+      "creditos": 29
+    },
+    {
+      "n": "Toni Toro",
+      "metal": "BRONCE",
+      "creditos": 28
+    },
+    {
+      "n": "Xavi Bellot",
+      "metal": "BRONCE",
+      "creditos": 24
+    },
+    {
+      "n": "Xavi Faura",
+      "metal": "BRONCE",
+      "creditos": 23
+    },
+    {
+      "n": "Xavi Vernet",
+      "metal": "BRONCE",
+      "creditos": 8
+    },
+    {
+      "n": "Zacarias Bauch",
+      "metal": "BRONCE",
+      "creditos": 28
+    }
+  ]
+}

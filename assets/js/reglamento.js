@@ -2,7 +2,7 @@
 
 function norm(s){ return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(); }
 function credClass(c){ return c < 0 ? 'neg' : c === 0 ? 'zero' : 'pos'; }
-function credLabel(c){ return c > 0 ? '+'+c : ''+c; }
+function credLabel(c){ return c == null ? '—' : c > 0 ? '+'+c : ''+c; }
 function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 
 /* ---- Render de los distintos tipos de bloque ---- */
@@ -284,6 +284,36 @@ function init(){
    ║   Son las imágenes codificadas. Es texto muy largo y normal.       ║
    ╚══════════════════════════════════════════════════════════════════╝ */
 
+/* ---- Coches desde el catálogo (Google Sheet MAESTRO → assets/data/catalogo.json) ----
+   Si REGLAMENTO.meta.catalogo existe, la tabla de modelos sale del catálogo
+   filtrando por su copa: créditos y peso los manda PitWall Control. En
+   meta.catalogo.coches ("MARCA|NOMBRE" del catálogo) van el nombre a mostrar
+   y la nota de preparación; un coche nuevo sin entrada sale con su nombre del
+   catálogo. Si el JSON no carga se usa la lista incrustada (REGLAMENTO.modelos). */
+function cargarCatalogo(){
+  var cfg = REGLAMENTO.meta && REGLAMENTO.meta.catalogo;
+  if(!cfg || !window.fetch) return Promise.resolve();
+  return fetch('../assets/data/catalogo.json', {cache:'no-cache'})
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(cat){
+      var marcas = cfg.marcas || {}, extra = cfg.coches || {};
+      var modelos = (cat.coches||[]).filter(function(c){ return (c.copas||[]).indexOf(cfg.copa) !== -1; })
+        .map(function(c){
+          var e = extra[c.marca+'|'+c.n] || {};
+          var m = { cred: c.creditos, model: e.n || c.n, marca: marcas[c.marca] || c.marca, peso: c.peso };
+          if(e.nota) m.note = e.nota;
+          return m;
+        });
+      if(!modelos.length) return;
+      modelos.sort(function(a,b){
+        return ((a.cred==null?99:a.cred)-(b.cred==null?99:b.cred)) || a.marca.localeCompare(b.marca) || a.model.localeCompare(b.model);
+      });
+      REGLAMENTO.modelos = modelos;
+    })
+    .catch(function(e){ console.warn('Reglamento: no se pudo leer el catálogo, uso la lista incrustada', e); });
+}
+
 /* Arrancar cuando el documento esté listo */
-if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', init);
-else init();
+function arrancar(){ cargarCatalogo().then(init); }
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', arrancar);
+else arrancar();
