@@ -286,7 +286,7 @@ function init(){
 
 /* ---- Coches desde el catálogo (Google Sheet MAESTRO → assets/data/catalogo.json) ----
    Si REGLAMENTO.meta.catalogo existe, la tabla de modelos sale del catálogo
-   filtrando por su copa: créditos y peso los manda PitWall Control. En
+   filtrando por su copa (o copas, en meta.catalogo.copas): créditos y peso los manda PitWall Control. En
    meta.catalogo.coches ("MARCA|NOMBRE" del catálogo) van el nombre a mostrar
    y la nota de preparación; un coche nuevo sin entrada sale con su nombre del
    catálogo. Si el JSON no carga se usa la lista incrustada (REGLAMENTO.modelos). */
@@ -297,16 +297,20 @@ function cargarCatalogo(){
     .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
     .then(function(cat){
       var marcas = cfg.marcas || {}, extra = cfg.coches || {};
-      var modelos = (cat.coches||[]).filter(function(c){ return (c.copas||[]).indexOf(cfg.copa) !== -1; })
+      var copas = [].concat(cfg.copas || cfg.copa);   // una copa o varias (p. ej. GRUPO C1 y C2)
+      var modelos = (cat.coches||[]).filter(function(c){ return (c.copas||[]).some(function(x){ return copas.indexOf(x) !== -1; }); })
         .map(function(c){
-          var e = extra[c.marca+'|'+c.n] || {};
-          var m = { cred: c.creditos, model: e.n || c.n, marca: marcas[c.marca] || c.marca, peso: c.peso };
+          var mk = String(c.marca||'').toUpperCase();
+          var e = extra[mk+'|'+c.n] || {};
+          var m = { cred: c.creditos, model: e.n || c.n, marca: marcas[mk] || c.marca, peso: c.peso };
           if(e.nota) m.note = e.nota;
           return m;
         });
       if(!modelos.length) return;
+      var conCred = REGLAMENTO.meta.creditos !== false;
       modelos.sort(function(a,b){
-        return ((a.cred==null?99:a.cred)-(b.cred==null?99:b.cred)) || a.marca.localeCompare(b.marca) || a.model.localeCompare(b.model);
+        var c = conCred ? ((a.cred==null?99:a.cred)-(b.cred==null?99:b.cred)) : 0;
+        return c || a.marca.localeCompare(b.marca) || a.model.localeCompare(b.model);
       });
       REGLAMENTO.modelos = modelos;
     })
